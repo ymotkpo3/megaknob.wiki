@@ -2,7 +2,7 @@
 The software is divided into several logical layers.
 
 
-# Software Architecture
+## Software Architecture
 ### Audio Layer
 
 Responsible for:
@@ -39,7 +39,7 @@ Application objects aggregate:
 - Display name
 - Volume information
 
-## Overlay Layer
+### Overlay Layer
 
 Responsible for:
 
