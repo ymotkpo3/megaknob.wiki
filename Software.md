@@ -1,16 +1,52 @@
+# Software
+The software is divided into several logical layers.
+
+
 # Software Architecture
+### Audio Layer
 
-The system is divided into three major components:
+Responsible for:
 
-1. Firmware
-2. Serial Communication
-3. Desktop Application
+- Enumerating active audio sessions
+- Reading volume levels
+- Applying volume changes
 
-```mermaid
-flowchart TD
-    Encoder --> RP2040
-    RP2040 --> Serial
-    Serial --> PythonApp
-    PythonApp --> PyCAW
-    PyCAW --> WindowsAudio
-```
+Libraries:
+
+- PyCAW
+
+### Process Layer
+
+Responsible for:
+
+- Process discovery
+- Executable path retrieval
+- Process metadata extraction
+
+Libraries:
+
+- psutil
+
+### Application Layer
+
+Represents audio-controllable applications.
+
+Application objects aggregate:
+
+- Audio session
+- Process information
+- Icon
+- Display name
+- Volume information
+
+### UI Layer
+
+Responsible for:
+
+- Menu system
+- OLED rendering
+- Navigation state
+
+### Communication Layer
+
+Responsible for serial communication between RP2040 and Python application.
