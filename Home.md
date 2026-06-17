@@ -5,7 +5,7 @@ Technical documentation for the project.
 ## Contents
 
 - [Hardware](Hardware)
-- [Software Architecture](SoftwareArchitecture)
+- [Software Architecture](Software Architecture)
 - Serial Protocol
 - Application Detection Heuristics
 - Troubleshooting
