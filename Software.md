@@ -44,7 +44,6 @@ Application objects aggregate:
 Responsible for:
 
 - Menu system
-- OLED rendering
 - Navigation state
 
 ### Communication Layer
