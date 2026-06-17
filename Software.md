@@ -39,12 +39,16 @@ Application objects aggregate:
 - Display name
 - Volume information
 
-### UI Layer
+## Overlay Layer
 
 Responsible for:
 
-- Menu system
-- Navigation state
+- Displaying current application
+- Displaying volume changes
+- User feedback
+- Navigation feedback
+
+The overlay appears temporarily when the encoder is used and provides visual feedback without requiring a dedicated display.
 
 ### Communication Layer
 
