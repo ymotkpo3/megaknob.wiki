@@ -8,29 +8,12 @@
 
 ## System Diagram
 
-Encoder
-    ↓
+Rotary Encoder
+      ↓
 XIAO RP2040
-    ↓ USB Serial
+      ↓ USB Serial
 Python Application
-    ↓
+      ↓
 PyCAW
-    ↓
+      ↓
 Windows Audio Sessions
-
-## Responsibilities
-
-### RP2040
-
-- Read rotary encoder input
-- Read encoder button presses
-- Manage menu navigation
-- Communicate with desktop application
-
-### Desktop Application
-
-- Enumerate audio sessions
-- Track processes
-- Control audio levels
-- Resolve application names
-- Retrieve process icons
